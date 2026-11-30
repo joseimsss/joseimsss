@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Jose I — Open Source Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191918"/>
+      <stop offset="60%" stop-color="#20201E"/>
+      <stop offset="100%" stop-color="#262522"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#D97757" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757"/>
+      <stop offset="65%" stop-color="#F09575"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F5F4EF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#F5F4EF" stroke-opacity="0.1"/>
+
+  <!-- Editorial spark mark -->
+  <g transform="translate(72, 68)">
+    <path d="M14 0 L17.2 10.8 L28 14 L17.2 17.2 L14 28 L10.8 17.2 L0 14 L10.8 10.8 Z" fill="#D97757"/>
+    <text x="42" y="19" fill="#A8A69E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2.2">OPEN SOURCE · MARTECH · AI TOOLING</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="72" y="162" fill="#F5F4EF" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="400" letter-spacing="-0.8">Jose I</text>
+  <text x="242" y="162" fill="#D97757" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="500">@joseimsss</text>
+
+  <!-- Subtitle -->
+  <text x="72" y="206" fill="#C9C7BE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21">
+    Building developer tools where Web Engineering, Growth Attribution &amp; MCP meet.
+  </text>
+
+  <!-- Accent divider -->
+  <rect x="72" y="232" width="420" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- Pills -->
+  <g transform="translate(72, 254)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <rect x="0" y="0" width="112" height="30" rx="15" fill="#2B2A27" stroke="#D97757" stroke-opacity="0.5"/>
+    <text x="56" y="19" text-anchor="middle" fill="#F5F4EF">TypeScript</text>
+
+    <rect x="124" y="0" width="84" height="30" rx="15" fill="#2B2A27" stroke="#F5F4EF" stroke-opacity="0.14"/>
+    <text x="166" y="19" text-anchor="middle" fill="#E5E3DA">Python</text>
+
+    <rect x="220" y="0" width="118" height="30" rx="15" fill="#2B2A27" stroke="#F5F4EF" stroke-opacity="0.14"/>
+    <text x="279" y="19" text-anchor="middle" fill="#E5E3DA">MCP Servers</text>
+
+    <rect x="350" y="0" width="136" height="30" rx="15" fill="#2B2A27" stroke="#F5F4EF" stroke-opacity="0.14"/>
+    <text x="418" y="19" text-anchor="middle" fill="#E5E3DA">SEO &amp; GA4 Tech</text>
+  </g>
+</svg>
